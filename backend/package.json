@@ -1,12 +1,13 @@
+
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "ShopSphere E-Commerce Backend",
+  "main": "src/Server.js",
   "scripts": {
     "test": "vitest run",
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js"
+    "dev": "nodemon src/Server.js",
+    "start": "node src/Server.js"
   },
   "keywords": [],
   "author": "",
